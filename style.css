@@ -1,0 +1,58 @@
+body{
+    background-color: rgb(23, 22, 26);
+    margin:0px 200px;
+}
+
+.tableForm{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    margin : 50px;
+    padding-right: 0px;
+    display: flex;
+    gap:5px;
+    margin-left:400px
+    
+}
+
+.addsection{
+    margin:50px;
+    display: inline-flex;
+    gap:8px;
+}
+
+h1{
+     text-align: center;
+}
+
+.btn{
+    height: 50px;
+    width:50px;
+    background-color: black;
+    color:aliceblue;
+    border-radius: 5px;
+}
+
+.addsection input{
+    height:50px;
+    width: 400px;
+    margin-left:0px;
+    box-shadow: 2px 2px 2px rgb(198, 194, 194);
+}
+
+.box{
+    margin-top:100px;
+    padding:10px;
+    background-color: azure;
+    box-shadow: 1px 2px 3px white;
+    border-radius:10px;
+    text-align: center;
+}
+
+
+.addbtn{
+    height: 50px;
+    width:50px;
+    background-color: black;
+    color:aliceblue;
+    border-radius: 5px;
+}
